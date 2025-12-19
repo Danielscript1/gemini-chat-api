@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+
+:root {
+
+  --color-primary: #FD8E46;
+  --color-primary-hover: #E67E36;
+  --color-primary-light: #FFA366;
+  --color-background: #ffffff;
+  --color-background-secondary: #F7F7F8;
+  --color-background-tertiary: #F9FAFB;
+  --color-text-primary: rgba(17, 17, 17, 0.87);
+  --color-text-secondary: #6B7280;
+  --color-text-tertiary: #9CA3AF;
+  --color-border: #E5E7EB;
+  --color-border-light: #F3F4F6;
+  --color-message-own: #FD8E46;
+  --color-message-other: #ffffff;
+  --color-error: #EF4444;
+  --color-success: #10B981;
+}
+
+
+@media (prefers-color-scheme: dark) {
+
+  :root:not([data-theme="light"]) {
+    --color-primary: #FD8E46;
+    --color-primary-hover: #E67E36;
+    --color-primary-light: #FFA366;
+    --color-background: #1F2937;
+    --color-background-secondary: #111827;
+    --color-background-tertiary: #374151;
+    --color-text-primary: rgba(255, 255, 255, 0.87);
+    --color-text-secondary: #D1D5DB;
+    --color-text-tertiary: #9CA3AF;
+    --color-border: #4B5563;
+    --color-border-light: #374151;
+    --color-message-own: #FD8E46;
+    --color-message-other: #374151;
+  }
+}
+
+:root[data-theme="dark"] {
+  --color-primary: #FD8E46;
+  --color-primary-hover: #E67E36;
+  --color-primary-light: #FFA366;
+  --color-background: #1F2937;
+  --color-background-secondary: #111827;
+  --color-background-tertiary: #374151;
+  --color-text-primary: rgba(255, 255, 255, 0.87);
+  --color-text-secondary: #D1D5DB;
+  --color-text-tertiary: #9CA3AF;
+  --color-border: #4B5563;
+  --color-border-light: #374151;
+  --color-message-own: #FD8E46;
+  --color-message-other: #374151;
+}
+
+:root[data-theme="light"] {
+  --color-primary: #FD8E46;
+  --color-primary-hover: #E67E36;
+  --color-primary-light: #FFA366;
+  --color-background: #ffffff;
+  --color-background-secondary: #F7F7F8;
+  --color-background-tertiary: #F9FAFB;
+  --color-text-primary: rgba(17, 17, 17, 0.87);
+  --color-text-secondary: #6B7280;
+  --color-text-tertiary: #9CA3AF;
+  --color-border: #E5E7EB;
+  --color-border-light: #F3F4F6;
+  --color-message-own: #FD8E46;
+  --color-message-other: #ffffff;
+}
+
+@theme {
+  --font-family-sans: 'Poppins', system-ui, sans-serif;
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-light: var(--color-primary-light);
+  
+  --color-background: var(--color-background);
+  --color-background-secondary: var(--color-background-secondary);
+  --color-background-tertiary: var(--color-background-tertiary);
+  
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-tertiary: var(--color-text-tertiary);
+  
+  --color-border: var(--color-border);
+  --color-border-light: var(--color-border-light);
+  
+  --color-message-own: var(--color-message-own);
+  --color-message-other: var(--color-message-other);
+  
+  --color-error: var(--color-error);
+  --color-success: var(--color-success);
+}
+
+:root {
+  font-family: 'Poppins', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: var(--color-text-primary);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+  vertical-align: baseline;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  background-color: var(--color-background-secondary);
+  font-size: 1rem;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
